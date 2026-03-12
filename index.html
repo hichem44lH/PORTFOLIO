@@ -3,30 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <title>portfolio</title>
 </head>
 <body>
-    <header>
-        <h1>welcome to my portfolio</h1>
-        <h2>hichem zaidi</h2>
-        <nav>
-            <a href="#bio">
-                bio
-            </a>
-            <a href="">education</a>
-            <a href="">experience</a>
-            <a href="">hobbies</a>
-            <a href="">contact me</a>
+    <header class="header">
+        <h1 class="title">welcome to my portfolio</h1>
+        <h2 class="name">hichem zaidi</h2>
+        <nav class="navbar">
+            <a href="#bio">bio</a>
+            <a href="#education">education</a>
+            <a href="#experience">experience</a>
+            <a href="#hobbies">hobbies</a>
+            <a href="#contact me">contact me</a>
 
         </nav>
     </header>
     <main>
-        <section id="bio">
-            <img width="200" height="200" src="me.jpg" alt="">
-            <p>bio</p>
+        <section id="bio" class="section">
+            <img width="200" height="200" src="me.jpg" alt="hichem zaidi">
+            <h2 class="section-title">bio</h2>
     
         </section>
-        <section id="education">
+        <section id="education" class="section">
             <h2>education</h2>
         <ul>
             <li>ibno rachik </li>
@@ -35,14 +35,16 @@
 
         </ul>
         </section>
-        <section id="experience">
+        <section id="experience" class="section">
             <h2>experience</h2>
-            <table border="1" cellspacing="0" cellpadding="5">
-                <thead>
-                    <th>position</th>
-                    <th>company</th>
-                    <th>duration</th>
-                </thead>
+            <table border ="2" cellspacing="0" cellpadding="5">
+     <thead>
+         <tr>
+         <th>position</th>
+         <th>company</th>
+        <th>duration</th>
+        </tr>
+           </thead>
                 <tr>
                     <td>barista</td>
                     <td>di piu</td>
@@ -55,7 +57,7 @@
                 </tr>
             </table>
         </section>
-        <section id="hobbies">
+        <section id="hobbies" class="section">
             <h2>hobbies</h2>
             <ul>
                 <li>gaming</li>
@@ -64,17 +66,17 @@
                 <li>running</li>
             </ul>
         </section>
-        <section id="contact">
+        <section id="contact me" class="section">
             <h2>contact me</h2>
             <form>
                 <input placeholder="type your name" type="text">
                 <input type="email" placeholder="type your email">
                 <br>
-                <textarea clas="5"rows="1" placeholder="type your message">
-                     </textarea>
+                <textarea rows="4" placeholder="type your message"></textarea>
                      <input type="submit" value="send" >
             </form>
         </section>
     </main>
+    
 </body>
 </html>

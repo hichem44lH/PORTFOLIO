@@ -1,0 +1,38 @@
+header h1{
+    color: color: rgb(6, 35, 35);
+}
+header h2{
+    color: rgb(208, 122, 18);
+}
+nav a{
+
+display: inline-block;       
+  padding: 10px 20px;
+  margin: 5px;
+  text-decoration: none;        
+  background-color: transparent;    
+  color: rgb(0, 0, 0);
+  border-radius: 25px;          
+  font-family: 'Courier New', Courier, monospace;
+  transition: background-color 0.3s ease;
+}
+nav a:hover {
+  background-color: gray;  
+}
+.section-title{
+  font-size: 32px;
+  font-weight: bold;
+position: sticky;
+display: flow-root;
+}
+body{
+  font-family:'Roboto', sans-serif;
+  margin:0;
+background-color:#f5f5f5;
+}
+.section{
+padding:40px;
+margin:20px;
+background-color:white;
+border-radius:10px;
+}
